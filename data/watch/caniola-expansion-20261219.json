@@ -1,0 +1,122 @@
+{
+  "version": "caniola-expansion-20261219",
+  "checked_at": "2026-12-19",
+  "scientific_name": "Eilema caniola",
+  "id": 98,
+  "gbif_key": 5116698,
+  "family": "Erebidae",
+  "rationale": "Högintressant bevakningsart med dokumenterad nordlig expansion i Tyskland och belagd dansk förekomst. Värmeälskande art som utnyttjar lav- och mossbevuxna tak i bebyggelse; varmare förhållanden och urbana värmeöar bedöms gynna expansionen.",
+  "status_summary": "Expanderande i norra Europa. Dansk förekomst är publicerad; bofast etablering från just 2020 har ännu inte belagts i den granskade källtexten. Svensk status är en avgränsad källkontroll, inte ett bevis på frånvaro.",
+  "limitations": "Svenska sökplatser är redaktionella hypoteser och inte fyndlokaler. Utländsk fenologi är försöksunderlag, inte en fast svensk flygkalender. Jonas Waldeck uppger dansk etablering sedan 2020; uppgiften är sparad som en tillskriven uppgift och kräver en oberoende etableringsreferens. Kartans licensierade fyndurval är inte hela utbredningen.",
+  "facts": [
+    [
+      "distribution",
+      "Dahl (2016) dokumenterar att artens nordgräns i Tyskland flyttats nästan 500 km sedan förstafyndet vid Kaiserstuhl 1936. År 2016 var den etablerad i flera städer längs Rhen, med nya belägg i Ruhr, Niederrhein och södra Niedersachsen.",
+      [
+        "dahl2016"
+      ]
+    ],
+    [
+      "distribution",
+      "Första belägget i Schleswig-Holstein: Lauenburg 5 juni 2021, Jan-Peter Demelt. Fler fjärilar noterades samma år och en andra generation i september. Detta är ett daterat regionalt förstafynd, inte ett mått på spridningshastighet.",
+      [
+        "sh2022"
+      ]
+    ],
+    [
+      "distribution",
+      "Aarvik m.fl. (2021) lägger till E. caniola för Danmark med hänvisning till Larsen (2020). Förteckningen till Larsens artikel placerar den bland migranter och tillfälliga gäster; publiceringsåret bevisar därför inte året då arten blev bofast.",
+      [
+        "check2021",
+        "dk2020"
+      ]
+    ],
+    [
+      "habitat",
+      "I Centraleuropa förekommer arten i klimatgynnad bebyggelse, särskilt vid mossbevuxna tak, men även på klippiga sluttningar. Södra Europas miljöer är bredare och kan inte direkt överföras till Sverige.",
+      [
+        "wagner"
+      ]
+    ],
+    [
+      "habitat",
+      "Sanetra m.fl. (2024) fann E. caniola som indikator för stadsmiljö i Darmstadt. Författarna beskriver nordlig expansion via moss- och lavbevuxna tak och en sannolik fördel av urbana värmeöar. Klimatuppvärmning är en rimlig bidragande förklaring; studien isolerar inte dess andel av spridningen.",
+      [
+        "sanetra2024"
+      ]
+    ],
+    [
+      "hosts",
+      "Larven äter främst lavar och alger på hårda underlag; Wagner nämner också mossa, dött organiskt material och blommor. En särskild svensk värdväxt är inte belagd, och namngivna kärlväxter bör inte användas som enda sökfilter.",
+      [
+        "wagner",
+        "sh2022"
+      ]
+    ],
+    [
+      "search",
+      "Fenologi i Centraleuropa: en till två generationer, maj–början av oktober, med toppar i juni och september enligt Wagner. Larven övervintrar och kan eftersökas på våren. Schleswig-Holsteins fynd i juni och september 2021 stöder ett tidigt och ett sent sökfönster nära Danmark.",
+      [
+        "wagner",
+        "sh2022"
+      ]
+    ],
+    [
+      "search",
+      "Blekgrå Eilema-arter kan förväxlas. Dokumentera fram- och bakvingar, storlek och detaljer; ett möjligt nytt svenskt fynd bör specialistgranskas. Bevara datum, plats, metod och bildunderlag i den ordinarie fyndrapporteringen.",
+      [
+        "lepi"
+      ]
+    ]
+  ],
+  "hypotheses": [
+    [
+      "Skånes kustnära bebyggelse",
+      "Prioritera äldre bebyggelse med lav- och mossbevuxna tak eller murar kring Malmö–Limhamn, Skanör–Falsterbo, Trelleborg och Helsingborg–Kullabygden. Det är geografiska och ekologiska sökförslag utifrån Danmark/norra Tyskland; inga svenska populationer eller enskilda fastigheter har verifierats."
+    ],
+    [
+      "Andra geografiska sökstråket",
+      "Pröva liknande varma miljöer kring Ystad–Simrishamn, sydligaste Hallandskusten och kustorter i Blekinge. Välj miljö på plats; hamnläge eller kort avstånd till kontinenten är inte i sig belägg för lämpligt larvhabitat."
+    ],
+    [
+      "När och hur leta?",
+      "Ljusfångst nära lämpliga tak och murar under varma kvällar i juni samt augusti–september är ett rimligt första försök. På våren kan larver eftersökas på tillgängliga ytor vid marknivå. Gå inte upp på tak; följ tillträdesregler. Flygtid och metod är hypoteser för Sverige."
+    ],
+    [
+      "Bedöm etablering separat",
+      "Återkommande vuxenfynd är intressanta, men larver, puppor eller uppfödning från lokalt insamlat material ger starkare stöd för reproduktion. Dokumentera eventuell närhet till transporter och skilj svensk inflygning från lokal etablering."
+    ]
+  ],
+  "expansion": {
+    "scientific_name": "Eilema caniola",
+    "high_interest": true,
+    "status": "documented_range_expansion",
+    "direction": "Norrut genom västra och norra Tyskland; publicerad dansk förekomst",
+    "period": "Tysk nordgräns 1936–2016; Schleswig-Holstein 2021; dansk förekomst publicerad 2020–2021",
+    "reason": "Nästan 500 km nordlig förskjutning dokumenterad av Dahl (2016), följd av regionalt förstafynd och två generationer i Schleswig-Holstein 2021. Värmeälskande art som sannolikt gynnas av uppvärmning och städers värmeöar.",
+    "caveat": "Dansk förekomst är inte samma sak som verifierad etablering från ett visst år. Ingen svensk ankomstprognos eller styrkt svensk population. Klimat är en bedömd bidragande faktor, inte isolerat bevisad ensam orsak.",
+    "source_ids": [
+      "dahl2016",
+      "sh2022",
+      "sanetra2024"
+    ],
+    "checked_at": "2026-12-19"
+  },
+  "phenology": {
+    "region": "Central Europe (not a Swedish flight calendar)",
+    "adult_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "peak_months": [
+      6,
+      9
+    ],
+    "overwintering_stage": "larva",
+    "source_id": "wagner"
+  }
+}

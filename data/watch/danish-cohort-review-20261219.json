@@ -1,0 +1,1139 @@
+{
+  "checked_at": "2026-12-19",
+  "source_url": "https://www.lepidoptera.dk/lepidoptera.php?vol=11",
+  "source_title": "Erik Steen Larsen 2020: Fund af nye storsommerfugle for den danske fauna siden 2005, Lepidoptera 11(10), p.347; Inhaltsverzeichnis",
+  "scope": "All 35 species in the 2020 contents listing; names Epirranthus/Lithophana/Thysonoplusia normalized explicitly to Epirranthis/Lithophane/Thysanoplusia",
+  "limitations": [
+    "Contents listing is not the full paper. Danish presence is not proof of breeding or establishment since 2020.",
+    "GBIF counts include all licenses and unreviewed determinations; Swedish positives require review, zero is not proof of absence.",
+    "New candidate queue is not an automatic addition to the map."
+  ],
+  "results": [
+    {
+      "scientific_name": "Apterona helicoidella",
+      "checklist": {
+        "number": "308",
+        "countries": [
+          "D",
+          "F",
+          "Lt",
+          "S"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Apatura ilia",
+      "checklist": {
+        "number": "2588",
+        "countries": [
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Pungeleria capreolaria",
+      "checklist": {},
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1966886,
+        "scientificName": "Pungeleria capreolaria (Denis & Schiffermüller) , 1775",
+        "canonicalName": "Pungeleria capreolaria",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Geometridae",
+        "genus": "Pungeleria",
+        "species": "Pungeleria capreolaria",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 6950,
+        "genusKey": 1966883,
+        "speciesKey": 1966886,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Pungeleria+capreolaria&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1966886&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1966886&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1966886&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1966886,
+      "sweden_raw_count": 2,
+      "recent_neighbour_raw_count": 358,
+      "denmark_raw_count": 233,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Nyctobrya muralis",
+      "checklist": {
+        "number": "4166",
+        "countries": [
+          "S",
+          "D"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Idaea rusticata",
+      "checklist": {
+        "number": "3122",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 5147478,
+        "scientificName": "Idaea rusticata (Denis & Schiffermüller) , 1775",
+        "canonicalName": "Idaea rusticata",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Geometridae",
+        "genus": "Idaea",
+        "species": "Idaea rusticata",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 6950,
+        "genusKey": 1973909,
+        "speciesKey": 5147478,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Idaea+rusticata&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5147478&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5147478&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5147478&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 5147478,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 6,
+      "denmark_raw_count": 1,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Scopula virgulata",
+      "checklist": {
+        "number": "3144",
+        "countries": [
+          "D",
+          "E",
+          "F",
+          "Lt",
+          "Lv",
+          "S"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Horisme radicaria",
+      "checklist": {
+        "number": "3316",
+        "countries": [
+          "D",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2025.pdf"
+        ]
+      },
+      "visible": true,
+      "checked_at": "2026-12-19",
+      "classification": "already_visible"
+    },
+    {
+      "scientific_name": "Heliomata glarearia",
+      "checklist": {
+        "number": "3456",
+        "countries": [
+          "D",
+          "F",
+          "Lt",
+          "Lv"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2025.pdf"
+        ]
+      },
+      "visible": true,
+      "checked_at": "2026-12-19",
+      "classification": "already_visible"
+    },
+    {
+      "scientific_name": "Macaria artesiaria",
+      "checklist": {
+        "number": "3465",
+        "countries": [
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Isturgia arenacearia",
+      "checklist": {
+        "number": "3458",
+        "countries": [
+          "D",
+          "E",
+          "Lt",
+          "Lv",
+          "S"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Aspitates ochrearia",
+      "checklist": {
+        "number": "3594",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1967265,
+        "scientificName": "Aspitates ochrearia (Rossi, 1794)",
+        "canonicalName": "Aspitates ochrearia",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Geometridae",
+        "genus": "Aspitates",
+        "species": "Aspitates ochrearia",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 6950,
+        "genusKey": 1967263,
+        "speciesKey": 1967265,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Aspitates+ochrearia&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1967265&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1967265&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1967265&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1967265,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 1,
+      "denmark_raw_count": 2,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Epirranthis diversata",
+      "checklist": {
+        "number": "3543",
+        "countries": [
+          "N",
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Aplasta ononaria",
+      "checklist": {},
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 5149474,
+        "scientificName": "Aplasta ononaria (Füssly, 1783)",
+        "canonicalName": "Aplasta ononaria",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Geometridae",
+        "genus": "Aplasta",
+        "species": "Aplasta ononaria",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 6950,
+        "genusKey": 1990677,
+        "speciesKey": 5149474,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Aplasta+ononaria&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5149474&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5149474&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5149474&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 5149474,
+      "sweden_raw_count": 3,
+      "recent_neighbour_raw_count": 27,
+      "denmark_raw_count": 10,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Thetidia smaragdaria",
+      "checklist": {
+        "number": "3618",
+        "countries": [
+          "N",
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Phaiogramma etruscaria",
+      "checklist": {
+        "number": "3632",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 4523516,
+        "acceptedUsageKey": 1961013,
+        "scientificName": "Phaiogramma etruscaria (Zeller, 1849)",
+        "canonicalName": "Phaiogramma etruscaria",
+        "rank": "SPECIES",
+        "status": "SYNONYM",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Geometridae",
+        "genus": "Chlorissa",
+        "species": "Chlorissa etruscaria",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 6950,
+        "genusKey": 1960966,
+        "speciesKey": 1961013,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Phaiogramma+etruscaria&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1961013&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1961013&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1961013&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1961013,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 1,
+      "denmark_raw_count": 1,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Gnophos obfuscata",
+      "checklist": {
+        "number": "3600",
+        "countries": [
+          "N",
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Cerura erminea",
+      "checklist": {
+        "number": "3731",
+        "countries": [
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1825176,
+        "scientificName": "Cerura erminea (Esper, 1783)",
+        "canonicalName": "Cerura erminea",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Notodontidae",
+        "genus": "Cerura",
+        "species": "Cerura erminea",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7016,
+        "genusKey": 1825121,
+        "speciesKey": 1825176,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Cerura+erminea&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1825176&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1825176&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1825176&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1825176,
+      "sweden_raw_count": 1,
+      "recent_neighbour_raw_count": 354,
+      "denmark_raw_count": 35,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Eutelia adulatrix",
+      "checklist": {},
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1777517,
+        "scientificName": "Eutelia adulatrix (Hübner, 1813)",
+        "canonicalName": "Eutelia adulatrix",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Euteliidae",
+        "genus": "Eutelia",
+        "species": "Eutelia adulatrix",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 4534947,
+        "genusKey": 7969922,
+        "speciesKey": 1777517,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Eutelia+adulatrix&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1777517&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1777517&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1777517&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1777517,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 1,
+      "denmark_raw_count": 2,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Rhyparia purpurata",
+      "checklist": {
+        "number": "3890",
+        "countries": [
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Eilema caniola",
+      "checklist": {
+        "number": "3850a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 5116698,
+        "scientificName": "Eilema caniola (Hübner, 1808)",
+        "canonicalName": "Eilema caniola",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Erebidae",
+        "genus": "Eilema",
+        "species": "Eilema caniola",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 4532185,
+        "genusKey": 7721234,
+        "speciesKey": 5116698,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Eilema+caniola&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5116698&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5116698&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5116698&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 5116698,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 242,
+      "denmark_raw_count": 24,
+      "classification": "added_to_beta",
+      "published_profile_id": 98
+    },
+    {
+      "scientific_name": "Simplicia rectalis",
+      "checklist": {
+        "number": "3918",
+        "countries": [
+          "D",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1778644,
+        "scientificName": "Simplicia rectalis (Eversmann, 1842)",
+        "canonicalName": "Simplicia rectalis",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Erebidae",
+        "genus": "Simplicia",
+        "species": "Simplicia rectalis",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 4532185,
+        "genusKey": 1778626,
+        "speciesKey": 1778644,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Simplicia+rectalis&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1778644&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1778644&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1778644&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1778644,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 10,
+      "denmark_raw_count": 1,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Eublemma purpurina",
+      "checklist": {
+        "number": "3957",
+        "countries": [
+          "D",
+          "E",
+          "F",
+          "Lt",
+          "N",
+          "S"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2021.pdf",
+          "update-2025.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Thysanoplusia orichalcea",
+      "checklist": {
+        "number": "3997",
+        "countries": [
+          "D",
+          "N"
+        ],
+        "sources": [
+          "checklist-2017.pdf",
+          "update-2025.pdf"
+        ]
+      },
+      "visible": true,
+      "checked_at": "2026-12-19",
+      "classification": "already_visible"
+    },
+    {
+      "scientific_name": "Chrysodeixis acuta",
+      "checklist": {
+        "number": "4002",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1785181,
+        "scientificName": "Chrysodeixis acuta (Walker)",
+        "canonicalName": "Chrysodeixis acuta",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Chrysodeixis",
+        "species": "Chrysodeixis acuta",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1785140,
+        "speciesKey": 1785181,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Chrysodeixis+acuta&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1785181&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1785181&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1785181&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1785181,
+      "sweden_raw_count": 1,
+      "recent_neighbour_raw_count": 2,
+      "denmark_raw_count": 2,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Syngrapha microgamma",
+      "checklist": {
+        "number": "4036",
+        "countries": [
+          "N",
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Aedia funesta",
+      "checklist": {
+        "number": "4130",
+        "countries": [
+          "D",
+          "F",
+          "E"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 5113847,
+        "scientificName": "Aedia funesta Esper",
+        "canonicalName": "Aedia funesta",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Aedia",
+        "species": "Aedia funesta",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 8782295,
+        "speciesKey": 5113847,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Aedia+funesta&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5113847&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5113847&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5113847&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 5113847,
+      "sweden_raw_count": 4,
+      "recent_neighbour_raw_count": 123,
+      "denmark_raw_count": 97,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Cucullia lucifuga",
+      "checklist": {
+        "number": "4057",
+        "countries": [
+          "N",
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Spodoptera cilium",
+      "checklist": {
+        "number": "4178a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 5109843,
+        "scientificName": "Spodoptera cilium Guenée, 1852",
+        "canonicalName": "Spodoptera cilium",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Spodoptera",
+        "species": "Spodoptera cilium",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1765207,
+        "speciesKey": 5109843,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Spodoptera+cilium&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5109843&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5109843&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=5109843&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 5109843,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 2,
+      "denmark_raw_count": 3,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Caradrina kadenii",
+      "checklist": {
+        "number": "4185",
+        "countries": [
+          "E"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1765017,
+        "scientificName": "Caradrina kadenii Freyer, 1836",
+        "canonicalName": "Caradrina kadenii",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Caradrina",
+        "species": "Caradrina kadenii",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1764920,
+        "speciesKey": 1765017,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Caradrina+kadenii&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1765017&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1765017&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1765017&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1765017,
+      "sweden_raw_count": 129,
+      "recent_neighbour_raw_count": 828,
+      "denmark_raw_count": 642,
+      "classification": "swedish_records_to_review"
+    },
+    {
+      "scientific_name": "Caradrina flavirena",
+      "checklist": {
+        "number": "4189a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 4534252,
+        "scientificName": "Caradrina flavirena Guenée, 1852",
+        "canonicalName": "Caradrina flavirena",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Caradrina",
+        "species": "Caradrina flavirena",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1764920,
+        "speciesKey": 4534252,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Caradrina+flavirena&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=4534252&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=4534252&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=4534252&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 4534252,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 1,
+      "denmark_raw_count": 1,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Lithophane leautieri",
+      "checklist": {
+        "number": "4387a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": true,
+      "checked_at": "2026-12-19",
+      "classification": "already_visible"
+    },
+    {
+      "scientific_name": "Aporophyla australis",
+      "checklist": {
+        "number": "4422a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 1760857,
+        "scientificName": "Aporophyla australis Boisduval, 1829",
+        "canonicalName": "Aporophyla australis",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Aporophyla",
+        "species": "Aporophyla australis",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1760849,
+        "speciesKey": 1760857,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Aporophyla+australis&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1760857&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1760857&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=1760857&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 1760857,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 2,
+      "denmark_raw_count": 2,
+      "classification": "candidate_needs_ecology_status_review"
+    },
+    {
+      "scientific_name": "Conisania luteago",
+      "checklist": {
+        "number": "4506",
+        "countries": [
+          "S",
+          "D",
+          "F",
+          "E",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Hadena irregularis",
+      "checklist": {
+        "number": "4519",
+        "countries": [
+          "S",
+          "D",
+          "F",
+          "Lv",
+          "Lt"
+        ],
+        "sources": [
+          "checklist-2017.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "classification": "swedish_checklist_record"
+    },
+    {
+      "scientific_name": "Mythimna alopecuri",
+      "checklist": {
+        "number": "4531a",
+        "countries": [
+          "D"
+        ],
+        "sources": [
+          "update-2021.pdf"
+        ]
+      },
+      "visible": false,
+      "checked_at": "2026-12-19",
+      "match": {
+        "usageKey": 7422711,
+        "scientificName": "Mythimna alopecuri Boisduval, 1840",
+        "canonicalName": "Mythimna alopecuri",
+        "rank": "SPECIES",
+        "status": "ACCEPTED",
+        "confidence": 99,
+        "matchType": "EXACT",
+        "kingdom": "Animalia",
+        "phylum": "Arthropoda",
+        "order": "Lepidoptera",
+        "family": "Noctuidae",
+        "genus": "Mythimna",
+        "species": "Mythimna alopecuri",
+        "kingdomKey": 1,
+        "phylumKey": 54,
+        "classKey": 216,
+        "orderKey": 797,
+        "familyKey": 7015,
+        "genusKey": 1767644,
+        "speciesKey": 7422711,
+        "class": "Insecta"
+      },
+      "evidence_urls": [
+        "https://api.gbif.org/v1/species/match?name=Mythimna+alopecuri&strict=true",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=7422711&country=SE&occurrenceStatus=PRESENT&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=7422711&country=DK&country=DE&country=PL&country=LT&country=LV&country=EE&decimalLatitude=53%2C60&year=2015%2C2026&occurrenceStatus=PRESENT&hasCoordinate=true&hasGeospatialIssue=false&limit=0",
+        "https://api.gbif.org/v1/occurrence/search?taxonKey=7422711&country=DK&occurrenceStatus=PRESENT&limit=0"
+      ],
+      "gbif_key": 7422711,
+      "sweden_raw_count": 0,
+      "recent_neighbour_raw_count": 1,
+      "denmark_raw_count": 1,
+      "classification": "candidate_needs_ecology_status_review"
+    }
+  ],
+  "omission_analysis": {
+    "Eilema caniola": "The original candidate pool required a name in Lepidoptera–Plant Associations in Europe.csv. Eilema caniola is absent there, so checklist presence could not reach assessment. Missing host-matrix coverage is not biological exclusion.",
+    "other_cases": "Earlier queue already records map-license selection bias; all-license presence is screened independently here. No claim that every absent species shares the same cause."
+  }
+}

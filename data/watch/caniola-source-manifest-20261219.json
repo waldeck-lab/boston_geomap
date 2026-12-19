@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "id": "dahl2016",
+      "title": "Dahl 2016: Eilema caniola im Ruhrgebiet und am Niederrhein, pp.146–148",
+      "url": "https://www.ag-rh-w-lepidopterologen.de/_mGala-16_Thea/wp-content/uploads/Melanargia-28H4.pdf",
+      "sha256": "17bb23417ba7fadb2e392627dbf1583167c73a86cbd93e8640df10980d061a03",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "sh2022",
+      "title": "Schleswig-Holstein: Rote Liste Schmetterlinge Band 2, Anmerkung 153",
+      "url": "https://umweltanwendungen.schleswig-holstein.de/Bestellsysteme/pdf/schmetterlinge/rl_schmetterlingebd2_2022.pdf",
+      "sha256": "cd6af5c68ed550ebd17af8def1020bb64332af9a3861d2e83b7cd281789cbb2a",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "wagner",
+      "title": "Wolfgang Wagner: European Lepidoptera and their ecology – Eilema caniola",
+      "url": "https://www.pyrgus.de/Eilema_caniola_en.html",
+      "sha256": "1fb7cfba12fcbe4d5e8e0b65b969fdb01b777dadb27c14af5bd85603f8b22d95",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "sanetra2024",
+      "title": "Sanetra et al. 2024: Disentangling how urbanisation influences moth diversity in grasslands",
+      "url": "https://resjournals.onlinelibrary.wiley.com/doi/full/10.1111/icad.12713",
+      "checked_at": "2026-12-19",
+      "unavailable": "HTTPError",
+      "sha256": "d26d7e849787c5cc7290b48c635e719e39e78b5c5034b261e29f9e14361248d4",
+      "archive_kind": "editorial_browser_review_not_original_page"
+    },
+    {
+      "id": "lepi",
+      "title": "Lepiforum: Eilema caniola – Bildbelege, Bestimmung und Verbreitung",
+      "url": "https://lepiforum.org/wiki/page/Eilema_caniola",
+      "sha256": "89e640110f2f1af77505746ca12b3392c9d197038963153b319536c567157168",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "dk2020",
+      "title": "Erik Steen Larsen 2020: Fund af nye storsommerfugle for den danske fauna siden 2005, Lepidoptera 11(10), p.347; Inhaltsverzeichnis",
+      "url": "https://www.lepidoptera.dk/lepidoptera.php?vol=11",
+      "sha256": "d06c0b5bddbea666ca1cdd17f06dc7b34159a22e8c3025fc906f56eacecc68d6",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "check2021",
+      "title": "Aarvik et al. 2021: Additions and corrections to the Nordic-Baltic Checklist",
+      "url": "https://www.entomologiskforening.no/wp-content/uploads/2025/06/Aarvik-et-al-2021.pdf",
+      "sha256": "d46dcc16e68dee7940bed275bbbdc6ce19f582df3360440d0fd9772c94031134",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    }
+  ]
+}
