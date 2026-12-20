@@ -1,0 +1,573 @@
+{
+  "version": "danish-candidates-review-20261219",
+  "checked_at": "2026-12-19",
+  "scope": "Fördjupad genomgång av de nio saknade arterna i Larsen 2020. Granskningsbeslut och sökhypoteser; inga nya artprofiler eller kartpunkter skapas automatiskt.",
+  "limitations": [
+    "Svenska råposter var noll för dessa nio i GBIF-kontrollen 2026-12-19 och de saknar svensk markering i det granskade nordisk-baltiska checklistunderlaget 2017/2021/2025. Detta bevisar inte svensk frånvaro och ersätter inte kontroll av sena svenska fynd.",
+    "Dansk förekomst är inte i sig belägg för bofasthet, expansion eller klimatdriven spridning.",
+    "Fenologi och föda anges för källans region. Svenska sökplatser är redaktionella hypoteser och inte fyndlokaler.",
+    "Förslagen nedan är granskningsresultat inför eventuella betaprofiler; de innebär inte produktionspublicering."
+  ],
+  "reviews": [
+    {
+      "scientific_name": "Idaea rusticata",
+      "family": "Geometridae",
+      "decision": "Prioritera betaprofil · föreslagen högintressant",
+      "recommendation": "Starkast nästa steg",
+      "proposed_high_interest": true,
+      "expansion_status": "documented_range_expansion",
+      "distribution": {
+        "text": "Wirooks & Hirneisen (2006) dokumenterar utvidgning norrut längs Rhen och österut från Nederländerna. Dansk katalognot anger förstafynd i Kruså 2010. Durhamdatabasen dokumenterar ett nordligt brittiskt fynd vid Souter Lighthouse 2023 och beskriver expansion i Yorkshire sedan 2006.",
+        "sources": [
+          "rusticata-expansion2006",
+          "danish-notes",
+          "durham-rusticata"
+        ]
+      },
+      "habitat": {
+        "text": "Tyska belägg finns bland annat från stationsmiljö i Hannover. Brittiska lokala fynd beskrivs från trädgårdar, kalkslänter och vegetationsklädda klapperstränder. Vuxenfyndens miljö är inte automatiskt larvens mikromiljö.",
+        "sources": [
+          "idaea-rusticata-lepi",
+          "sussex-rusticata"
+        ]
+      },
+      "hosts": {
+        "text": "Det brittiska underlaget anger murgröna (Hedera) och skogsklematis (Clematis vitalba), men födan är inte lokalt fastställd i Sussex. Undvik att översätta en växtlista till säker svensk föda.",
+        "sources": [
+          "uk-rusticata",
+          "sussex-rusticata"
+        ]
+      },
+      "phenology": {
+        "text": "Brittisk huvudflygtid juli–augusti; Durham anger slutet av juli–slutet av augusti. Lepiforum har tyska fynd i juni. Detta ger ett försöksfönster juni–augusti i Sverige, inte en verifierad svensk flygkalender.",
+        "sources": [
+          "uk-rusticata",
+          "durham-rusticata",
+          "idaea-rusticata-lepi"
+        ]
+      },
+      "swedish_search_hypothesis": "Ljusfångst vid varma trädgårdar, buskiga ruderatmarker och järnvägsnära miljöer i sydvästra Skåne, exempelvis Malmö–Trelleborg och Helsingborgstrakten. Inventera vegetationen på plats; danska förstafyndet nära tyska gränsen ger ingen beräknad svensk ankomsttid.",
+      "caveats": [
+        "Expansionsriktningar är dokumenterade regionalt, inte en sammanhängande spridningsfront ända till Sverige.",
+        "En till synes relevant Wagner-URL visade en annan art, Idaea atlantica, och har uttryckligen uteslutits som faktakälla."
+      ]
+    },
+    {
+      "scientific_name": "Aspitates ochrearia",
+      "family": "Geometridae",
+      "decision": "Regional gästbevakning · normal prioritet",
+      "recommendation": "Relevant men ingen styrkt aktuell expansionsflagga",
+      "proposed_high_interest": false,
+      "expansion_status": "not_demonstrated_in_review",
+      "distribution": {
+        "text": "Dansk katalognot anger ett förstafynd från Bjerregård på västra Jylland 2008. Den belgiska katalogen beskriver arten som mycket lokal och sällsynt, främst vid kusten och Scheldemynningen. Ett danskt fynd bevisar ingen etablerad skandinavisk population.",
+        "sources": [
+          "danish-notes",
+          "belgium-ochrearia"
+        ]
+      },
+      "habitat": {
+        "text": "Näringsfattiga torra gräsmarker och öppna sydliga miljöer enligt Wagner. Den belgiska förekomsten är i stor utsträckning kustanknuten.",
+        "sources": [
+          "aspitates-ochrearia-wagner",
+          "belgium-ochrearia"
+        ]
+      },
+      "hosts": {
+        "text": "Wagner beskriver sannolik polyfagi i örtskiktet och en möjlig preferens för ärtväxter. Belgiska katalogen anger bland annat Plantago coronopus och andra låga örter. Födoöverföring till Sverige är obekräftad.",
+        "sources": [
+          "aspitates-ochrearia-wagner",
+          "belgium-ochrearia"
+        ]
+      },
+      "phenology": {
+        "text": "Belgien: slutet av april–slutet av augusti i en, ibland två generationer. Wagner redovisar vår och höst i sydligare områden. En sydlig kalender bör inte användas som bevis för svensk vår- eller höstflygning.",
+        "sources": [
+          "belgium-ochrearia",
+          "aspitates-ochrearia-wagner"
+        ]
+      },
+      "swedish_search_hypothesis": "Öppna torra kustgräsmarker och sandiga marker i sydligaste Skåne. Pröva dagsök i gräsvegetationen och ljusfångst under sommaren; detta är en habitatbaserad hypotes.",
+      "caveats": [
+        "Ingen daterad serie som visar nordlig expansion hittades i genomgången."
+      ]
+    },
+    {
+      "scientific_name": "Phaiogramma etruscaria",
+      "family": "Geometridae",
+      "decision": "Sällsynt gästbevakning · normal/låg prioritet",
+      "recommendation": "Behåll som möjlig gäst, utan expansionsflagga",
+      "proposed_high_interest": false,
+      "expansion_status": "not_demonstrated_in_review",
+      "distribution": {
+        "text": "Dansk förekomst ingår i det granskade checklistunderlaget. Wagner beskriver huvudsakligt område från Nordafrika och Sydeuropa till Centralasien, med nordlig förekomst bland annat i östra Österrike, södra Slovakien och Ungern. Dansk förekomst ska inte presenteras som bofasthet.",
+        "sources": [
+          "check2021",
+          "dk2020",
+          "phaiogramma-etruscaria-wagner"
+        ]
+      },
+      "habitat": {
+        "text": "Torra, varma miljöer som garrigue, trädesmark och steniga sluttningar.",
+        "sources": [
+          "phaiogramma-etruscaria-wagner"
+        ]
+      },
+      "hosts": {
+        "text": "Polyfag på örter och buskar, ofta flockblommiga växter. Wagner dokumenterar larver på Coridothymus capitatus på Samos och Dorycnium i Niederösterreich; detta är utländska födofynd.",
+        "sources": [
+          "phaiogramma-etruscaria-wagner"
+        ]
+      },
+      "phenology": {
+        "text": "Sydliga områden: flera generationer april–oktober. Vid nordkanten anger Wagner vanligen två generationer maj–augusti. Flygtiderna behöver knytas till region.",
+        "sources": [
+          "phaiogramma-etruscaria-wagner"
+        ]
+      },
+      "swedish_search_hypothesis": "Varma ört- och buskrika torrmarker i sydöstra Skåne och på Öland, särskilt vid gynnsamma inflygningslägen. Ingen specifik svensk värdväxtpopulation är verifierad.",
+      "caveats": [
+        "De nordligaste ströfynden säger inget säkert om etableringsförmåga i Sverige."
+      ]
+    },
+    {
+      "scientific_name": "Eutelia adulatrix",
+      "family": "Euteliidae",
+      "decision": "Avvakta taxonomisk kontroll",
+      "recommendation": "Inget okritiskt punkt- eller bildimportflöde",
+      "proposed_high_interest": false,
+      "expansion_status": "taxonomic_identity_review",
+      "distribution": {
+        "text": "Dansk förekomst är publicerad, men det äldre namnbegreppet behöver omprövas. Lepiforums genomgång av Yela m.fl. (2025) beskriver avskiljningen av bland annat E. iberiatrix från iberiska/nordvästafrikanska populationer och ytterligare östliga taxa. Originalrevisionens fulltext har inte granskats här.",
+        "sources": [
+          "check2021",
+          "dk2020",
+          "eutelia-adulatrix-lepi"
+        ]
+      },
+      "habitat": {
+        "text": "Wagners grekiska observationer gäller varma buskrika miljöer, öppna skogar och sluttningar. Hans vidare geografiska sammanfattning använder ett äldre, bredare artbegrepp och ska inte automatiskt föras över till E. adulatrix i snäv mening.",
+        "sources": [
+          "eutelia-adulatrix-wagner",
+          "eutelia-adulatrix-lepi"
+        ]
+      },
+      "hosts": {
+        "text": "Pistacia terebinthus är dokumenterad genom Wagners larv- och äggfynd i norra Grekland. Lepiforum har larvfynd på Cotinus coggygria i Österrike 2024. Importera inte alla äldre Rhus/Schinus-uppgifter som säker föda för det reviderade taxonet.",
+        "sources": [
+          "eutelia-adulatrix-wagner",
+          "eutelia-adulatrix-lepi"
+        ]
+      },
+      "phenology": {
+        "text": "Flera generationer vår–höst redovisas i det sydliga underlaget. Det är ingen verifierad nordisk flygkalender.",
+        "sources": [
+          "eutelia-adulatrix-wagner"
+        ]
+      },
+      "swedish_search_hypothesis": "Om arten senare tas med: ljusspaning vid varma sydsvenska kustlägen under inflygningsperioder; eventuella larvsök i odlade Cotinus-bestånd måste bygga på kontrollerad taxonidentitet.",
+      "caveats": [
+        "Äldre spanska/portugisiska bilder och observationer kan avse E. iberiatrix.",
+        "Begär specialistkontroll av det danska beläggets identitet enligt den nya revisionen. Använd inte de äldre fynden för en säker expansionsflagga."
+      ]
+    },
+    {
+      "scientific_name": "Simplicia rectalis",
+      "family": "Erebidae",
+      "decision": "Regional/baltisk bevakning · normal prioritet",
+      "recommendation": "Intressant nästa profil efter bättre ekologikontroll",
+      "proposed_high_interest": false,
+      "expansion_status": "new_country_record_not_general_expansion",
+      "distribution": {
+        "text": "Dansk katalognot anger Vanløse 2011. Lettlands LIFE FOR SPECIES-projekt dokumenterar ett nationellt förstafynd nära Krāslava i början av juli 2022. Samtidigt anger den tyska rödlistans bedömning från 2011 mycket låg förekomst och långsiktig tillbakagång. Nytt landfynd är därför inte liktydigt med generell expansion.",
+        "sources": [
+          "danish-notes",
+          "latvia2022",
+          "german-rectalis-redlist"
+        ]
+      },
+      "habitat": {
+        "text": "Dokumenterade vuxenfynd hos Lepiforum omfattar en nedlagd lertäkt med häckar/ungskog i Österrike och fynd vid bete eller ljus i Brandenburg/Sachsen. Detta fastställer inte larvhabitatet.",
+        "sources": [
+          "simplicia-rectalis-lepi"
+        ]
+      },
+      "hosts": {
+        "text": "Ingen tillräckligt säker artspecifik larvföda kunde fastställas i de kontrollerade källorna. Föda hos andra Herminiinae ska inte ärvas till denna art.",
+        "sources": [
+          "simplicia-rectalis-lepi"
+        ]
+      },
+      "phenology": {
+        "text": "Granskade fältexempel omfattar juni, juli, augusti och september. Uppfödningsfoton har separerats från fångstdatum; exemplen är inte en fullständig flygkalender.",
+        "sources": [
+          "simplicia-rectalis-lepi",
+          "latvia2022"
+        ]
+      },
+      "swedish_search_hypothesis": "Bete och ljus vid varma busk- och skogsbryn i sydöstra Sverige, exempelvis Blekinge och östra Skåne. Baltiska belägg motiverar bevakning men pekar inte ut en svensk ankomstplats.",
+      "caveats": [
+        "Brist på larvekologiskt underlag kvarstår.",
+        "Fotodatum för uppfödda individer, inklusive en framtidsdaterad bildtext, används inte som fältdatum eller expansionsbevis."
+      ]
+    },
+    {
+      "scientific_name": "Spodoptera cilium",
+      "family": "Noctuidae",
+      "decision": "Tillfällig gäst eller införsel · låg etableringsprioritet",
+      "recommendation": "Skilj migration från varuinförsel",
+      "proposed_high_interest": false,
+      "expansion_status": "migrant_or_introduced_not_established_expansion",
+      "distribution": {
+        "text": "Dansk förekomst har lagts till i Aarvik m.fl. (2021). Det brittiska underlaget beskriver mycket sällsynt invandring. Lepiforum skiljer detta från ett tyskt larvfynd i importerad paprika 1994; införsel visar ingen lokal population.",
+        "sources": [
+          "check2021",
+          "uk-cilium",
+          "spodoptera-cilium-lepi"
+        ]
+      },
+      "habitat": {
+        "text": "Wagners observationer gäller varma, fuktiga och gräsrika miljöer, även bevattnade grönytor. I Spanien noterade han larver på frodigt gräs vid vatten och inte på intilliggande torrt gräs.",
+        "sources": [
+          "spodoptera-cilium-wagner"
+        ]
+      },
+      "hosts": {
+        "text": "Gräs (Poaceae) är huvudföda i det granskade ekologiska underlaget. Uppgifter från importerade grönsaker måste skiljas från dokumenterad naturlig larvföda och lokal utveckling.",
+        "sources": [
+          "spodoptera-cilium-wagner",
+          "spodoptera-cilium-lepi"
+        ]
+      },
+      "phenology": {
+        "text": "I varma områden flera generationer under året. Brittiska gästfynd ligger främst september–oktober. Året-runt-utveckling får inte överföras till svenska klimatförhållanden.",
+        "sources": [
+          "spodoptera-cilium-wagner",
+          "uk-cilium"
+        ]
+      },
+      "swedish_search_hypothesis": "Ljusfångst i kustnära södra Sverige under varma höstperioder med sydliga luftströmmar. Notera varu- eller planttransport i närheten och utred larvfynd separat.",
+      "caveats": [
+        "Inte belagd som bofast nordlig expansionsart i genomgången.",
+        "Klimat och inflygning är inte samma sak som förmåga att övervintra i Sverige."
+      ]
+    },
+    {
+      "scientific_name": "Caradrina flavirena",
+      "family": "Noctuidae",
+      "decision": "Sällsynt gästbevakning · normal/låg prioritet",
+      "recommendation": "Ingen högintressant expansionsflagga ännu",
+      "proposed_high_interest": false,
+      "expansion_status": "not_demonstrated_in_review",
+      "distribution": {
+        "text": "Aarvik m.fl. (2021) lägger till dansk förekomst med hänvisning till Bech m.fl. (2017). UKmoths beskriver ett enstaka brittiskt fynd från oktober 1967. Det är underlag för sällsynt gästförekomst, inte en dokumenterad pågående expansion mot Sverige.",
+        "sources": [
+          "check2021",
+          "uk-flavirena"
+        ]
+      },
+      "habitat": {
+        "text": "Torra, heta platser med inslag av öppen jord enligt Wagners ekologiska redogörelse.",
+        "sources": [
+          "caradrina-flavirena-wagner"
+        ]
+      },
+      "hosts": {
+        "text": "Polyfag på låga örter och gräs vid marknivå. UKmoths nämner maskrosor bland födoexemplen; svensk föda är inte fastställd.",
+        "sources": [
+          "caradrina-flavirena-wagner",
+          "uk-flavirena"
+        ]
+      },
+      "phenology": {
+        "text": "Flera generationer från vår till höst i sydliga områden. Wagners uppgifter om sommarvila gäller torra områden. Det historiska brittiska oktoberfyndet är inte en fullständig nordlig flygkalender.",
+        "sources": [
+          "caradrina-flavirena-wagner",
+          "uk-flavirena"
+        ]
+      },
+      "swedish_search_hypothesis": "Ljusspaning vid varma sandiga eller ruderatpräglade kustlägen i södra Skåne, främst som försök under sensommar/höst. Bestämningen behöver skiljas från liknande Caradrina-arter.",
+      "caveats": [
+        "En generell webbträff med Sverige i rubriken gav ingen spårbar svensk observation och har inte använts som svensk statuskälla."
+      ]
+    },
+    {
+      "scientific_name": "Aporophyla australis",
+      "family": "Noctuidae",
+      "decision": "Prioritera vanlig betaprofil",
+      "recommendation": "God kustanknuten bevakningskandidat",
+      "proposed_high_interest": false,
+      "expansion_status": "regional_spread_evidence_not_swedish_front",
+      "distribution": {
+        "text": "Dansk förekomst finns i Aarvik m.fl. (2021). Grensparks rapport för 2015 beskriver ett fynd i Ruige Heide 2014, innanför tidigare belgiska kustområden, och diskuterar Schelde som möjlig spridningskorridor. Detta är regional spridning, inte ett belägg för en sammanhängande front mot Sverige.",
+        "sources": [
+          "check2021",
+          "australis-monitoring2015"
+        ]
+      },
+      "habitat": {
+        "text": "I norra delen av området är kustmiljöer som sanddyner, klapperstränder och kustbranter viktiga. Wagner redovisar även öppna betesmarker, torra sluttningar och gles skog längre söderut.",
+        "sources": [
+          "uk-australis",
+          "aporophyla-australis-wagner"
+        ]
+      },
+      "hosts": {
+        "text": "Larven är polyfag i örtskiktet. Brittiskt underlag anger gräs och olika örter; en särskild svensk huvudvärdväxt kan inte fastställas.",
+        "sources": [
+          "aporophyla-australis-wagner",
+          "uk-australis"
+        ]
+      },
+      "phenology": {
+        "text": "En huvudsakligen höstflygande generation. I den nordliga delen ungefär från mitten av september; brittiska uppgifter omfattar sensommar–höst. Larver utvecklas över vinter/vår och puppan har sommarvila enligt Wagner.",
+        "sources": [
+          "aporophyla-australis-wagner",
+          "uk-australis"
+        ]
+      },
+      "swedish_search_hypothesis": "Ljus och eventuellt bete vid gräs- och örtrika kustmarker kring Falsterbo–Skanör, Trelleborg och Skånes sydkust i september–oktober. Säkerställ tillträde och lämpligt mikrohabitat på plats.",
+      "caveats": [
+        "Kan förväxlas med andra Aporophyla; robust bestämningsunderlag krävs.",
+        "Ingen högintressantflagga på enbart två råposter i vald grannlandsfront."
+      ]
+    },
+    {
+      "scientific_name": "Mythimna alopecuri",
+      "family": "Noctuidae",
+      "decision": "Sällsynt sydlig gäst · låg etableringsprioritet",
+      "recommendation": "Bevakningsreserv utan expansionsflagga",
+      "proposed_high_interest": false,
+      "expansion_status": "not_demonstrated_in_review",
+      "distribution": {
+        "text": "Aarvik m.fl. (2021) lägger till dansk förekomst med hänvisning till Larsen m.fl. (2019). Kravchenko m.fl. (2007) beskriver ett medelhavs-turanskt område. En dansk ströpost bevisar inte etablering eller en bestående nordlig expansion.",
+        "sources": [
+          "check2021",
+          "israel-hadeninae2007-review"
+        ]
+      },
+      "habitat": {
+        "text": "I Israel beskrivs arten som knuten till stäppmiljöer. Lepiforum har dokumenterade vuxenfynd från bland annat Ukraina och en mycket torr stenig sluttning i norra Grekland. Dessa miljöer bör inte översättas direkt till svensk larvbiotop.",
+        "sources": [
+          "israel-hadeninae2007-review",
+          "mythimna-alopecuri-lepi"
+        ]
+      },
+      "hosts": {
+        "text": "Gräs anges som sannolik larvföda, inte säkerställt som en särskild värdväxt i den granskade israeliska redogörelsen. Artens namn bevisar inte att larven använder just Alopecurus.",
+        "sources": [
+          "israel-hadeninae2007-review",
+          "mythimna-alopecuri-lepi"
+        ]
+      },
+      "phenology": {
+        "text": "Israeliskt underlag anger två generationer, april–maj och september–oktober. Lepiforums fältexempel visar regional variation. Inget av detta är en verifierad svensk flygkalender.",
+        "sources": [
+          "israel-hadeninae2007-review",
+          "mythimna-alopecuri-lepi"
+        ]
+      },
+      "swedish_search_hypothesis": "Ljus och bete vid öppna gräsrika kustlägen i södra och sydöstra Sverige under varm sensommar/höst. Detta är ett försök att fånga en möjlig gäst, inte en rekommendation grundad på känd svensk etablering.",
+      "caveats": [
+        "Födan och övervintringsmöjligheten i Sverige är otillräckligt kända.",
+        "Primärartikelns uppgifter granskades via indexerad författaruppladdad fulltext; lokal original-PDF kunde inte hämtas."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "idaea-rusticata-lepi",
+      "title": "Lepiforum: Idaea rusticata",
+      "url": "https://lepiforum.org/wiki/page/Idaea_rusticata",
+      "sha256": "d1b6b9af948acda4795d999c3cd524b9d7ce55b4bf9c8326a843bad06f51a13a",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "eutelia-adulatrix-lepi",
+      "title": "Lepiforum: Eutelia adulatrix",
+      "url": "https://lepiforum.org/wiki/page/Eutelia_adulatrix",
+      "sha256": "80587fc4c1287d746a71cd5a2b2e1f7326e2d1484acc465e46b538487d1ef7c9",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "simplicia-rectalis-lepi",
+      "title": "Lepiforum: Simplicia rectalis",
+      "url": "https://lepiforum.org/wiki/page/Simplicia_rectalis",
+      "sha256": "97f04dc93c6a5eafbc3727e5c4a3328ad0128cd0bf9635d3c7c9d8cdb734c821",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "spodoptera-cilium-lepi",
+      "title": "Lepiforum: Spodoptera cilium",
+      "url": "https://lepiforum.org/wiki/page/Spodoptera_cilium",
+      "sha256": "1c781d23abf6b9562ace53b85ed4a7d58c8445e9dc952e0b1ec30c68733af311",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "mythimna-alopecuri-lepi",
+      "title": "Lepiforum: Mythimna alopecuri",
+      "url": "https://lepiforum.org/wiki/page/Mythimna_alopecuri",
+      "sha256": "b6384f4bdc3076d6a9a523d1f4ba03400d43711ee7919af81cd453e0332c8f83",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "aspitates-ochrearia-wagner",
+      "title": "Wolfgang Wagner: Aspitates ochrearia",
+      "url": "https://www.pyrgus.de/Aspitates_ochrearia_en.html",
+      "sha256": "d6fb726d829d2470917a576e83ecde341ade78222ba173217fd48b7e1daf7c66",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "phaiogramma-etruscaria-wagner",
+      "title": "Wolfgang Wagner: Phaiogramma etruscaria",
+      "url": "https://www.pyrgus.de/Phaiogramma_etruscaria_en.html",
+      "sha256": "30c76ed1162a9ff20877d8643fa2c678e1ce9627f0d5890ea7603be24a8810ae",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "eutelia-adulatrix-wagner",
+      "title": "Wolfgang Wagner: Eutelia adulatrix",
+      "url": "https://www.pyrgus.de/Eutelia_adulatrix_en.html",
+      "sha256": "88ac81e05d76647fc5a1d78eab0061209334477bc1e42523030b113b54776256",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "spodoptera-cilium-wagner",
+      "title": "Wolfgang Wagner: Spodoptera cilium",
+      "url": "https://www.pyrgus.de/Spodoptera_en.html",
+      "sha256": "db6811e35752eadb4d82468712c4b1ef98c717dd3a4aafeddd13c3f0e489b998",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "caradrina-flavirena-wagner",
+      "title": "Wolfgang Wagner: Caradrina flavirena",
+      "url": "https://www.pyrgus.de/Caradrina_flavirena_en.html",
+      "sha256": "f6e3140d5e11a49f215801645566cff4e9fa5306727c5474bedeeee6bfea1917",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "aporophyla-australis-wagner",
+      "title": "Wolfgang Wagner: Aporophyla australis",
+      "url": "https://www.pyrgus.de/Aporophyla_australis_en.html",
+      "sha256": "2480a90fe8e1b08111d92c4a807debf780dac9544a45f2f98cef01f78c910982",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "rusticata-expansion2006",
+      "title": "Wirooks & Hirneisen 2006: Zur Arealerweiterung von Idaea rusticata, Melanargia18:209–213",
+      "url": "https://www.ag-rh-w-lepidopterologen.de/_mGala-16_Thea/wp-content/uploads/Melanargia18H4.pdf",
+      "sha256": "f7b523364bcf7d24116da8f08af69ed93609ca53ceecd039cc9a809eed2b6623",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "danish-notes",
+      "title": "Lepidopterologisk Forening: noter til kataloger",
+      "url": "https://lepidoptera.dk/dklist/noter.php",
+      "sha256": "ea87e6a940b0610e3d8ea82e6db00ed131aef16bddc6d23e83a24e0a7bc692c6",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "latvia2022",
+      "title": "LIFE FOR SPECIES / University of Latvia: noteworthy 2022 finds",
+      "url": "https://sarkanagramata.lu.lv/en/news/the-most-interesting-species-finds-in-the-field-work-season-of-2022/",
+      "sha256": "8df25893dd035d3b50a546654bd480071963c528523f52bf4f470d1d34872680",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "uk-australis",
+      "title": "UKmoths: Aporophyla australis",
+      "url": "https://www.ukmoths.org.uk/species/aporophyla-australis/",
+      "sha256": "bfa310c9e42127064502ec37269abcca669ef56a86ac60d0e844737fbf49d2aa",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "uk-flavirena",
+      "title": "UKmoths: Caradrina flavirena",
+      "url": "https://www.ukmoths.org.uk/species/caradrina-flavirena/",
+      "sha256": "dfc8734b11c217576a46f26415731c5a4f6a2e5fa6177c458a68819db8b8502a",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "uk-cilium",
+      "title": "UKmoths: Spodoptera cilium",
+      "url": "https://www.ukmoths.org.uk/species/spodoptera-cilium/",
+      "sha256": "4d3c81c894372afb09bfe004e89f664d981ed482787a1f723a40c725197e788c",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "australis-monitoring2015",
+      "title": "Baeten et al. 2015: monitoring moths in Grenspark De Zoom–Kalmthoutse Heide",
+      "url": "https://grensparkkalmthoutseheide.com/en/wp-content/uploads/2020/04/2015-monitoring-moths-stijn-baeten-wout-de-rouck-joris-elst-dan-slootmaekers.pdf",
+      "sha256": "338be0c3635d4ddcdc9c3daad17840e3c94eb52eb75d776f814c8cfdab5b7205",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "uk-rusticata",
+      "title": "UKmoths: Idaea rusticata",
+      "url": "https://www.ukmoths.org.uk/species/idaea-rusticata/",
+      "sha256": "a3009bd7512cf1f289ec40d137db121d5efb3f5c7960d43d18fc79ff2efe5a74",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "durham-rusticata",
+      "title": "Durham Moths / VC66: Idaea rusticata",
+      "url": "https://durhammoths.org/taxonomy/geometridae/idaea-rusticata",
+      "sha256": "01691951a91bc8e2267cc1ccdb689de5cbbe240c2772ff35652e7a43d5fce358",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "german-rectalis-redlist",
+      "title": "Rote-Liste-Zentrum: Simplicia rectalis, assessment2011",
+      "url": "https://www.rote-liste-zentrum.de/en/detailseite/?species_uuid=ebec0708-8c04-41c3-ae3c-5dc7716296c9",
+      "sha256": "a1cdf625006966baf6bf22cf0c6e523a07dbb9ddec92be078b999640ee451308",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "belgium-ochrearia",
+      "title": "Catalogue of Lepidoptera of Belgium: Aspitates ochrearia",
+      "url": "https://projects.biodiversity.be/lepidoptera/species/5565/",
+      "sha256": "72758e26fc19d244383d9a885c2c06715432c60b96d42df98263acc63a274721",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "israel-hadeninae2007-review",
+      "title": "Kravchenko et al. 2007: The Hadeninae of Israel — indexed author full-text review",
+      "url": "https://www.researchgate.net/publication/26543859_The_Hadeninae_of_IsraelLepidoptera_Noctuidae",
+      "sha256": "3fbb806459d6ab2a61d844ae1cc5278d835e4a9e00f2663f0f712153b3e6da02",
+      "checked_at": "2026-12-19",
+      "archive_kind": "editorial_review_of_indexed_author_full_text_not_original_pdf"
+    },
+    {
+      "id": "sussex-rusticata",
+      "title": "Sussex Moth Group: Idaea rusticata — regional species account",
+      "url": "https://www.sussexmothgroup.org.uk/site/speciesAccount.php?speciesRef=70.0040",
+      "sha256": "f9aafdb607fe583b33f1f72bd02358e613c92e48d3aced51dab2415de5db4f6b",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "dk2020",
+      "title": "Erik Steen Larsen 2020: Fund af nye storsommerfugle for den danske fauna siden 2005, Lepidoptera 11(10), p.347; Inhaltsverzeichnis",
+      "url": "https://www.lepidoptera.dk/lepidoptera.php?vol=11",
+      "sha256": "d06c0b5bddbea666ca1cdd17f06dc7b34159a22e8c3025fc906f56eacecc68d6",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "check2021",
+      "title": "Aarvik et al. 2021: Additions and corrections to the Nordic-Baltic Checklist",
+      "url": "https://www.entomologiskforening.no/wp-content/uploads/2025/06/Aarvik-et-al-2021.pdf",
+      "sha256": "d46dcc16e68dee7940bed275bbbdc6ce19f582df3360440d0fd9772c94031134",
+      "checked_at": "2026-12-19"
+    }
+  ],
+  "rejected_sources": [
+    {
+      "id": "idaea-rusticata-wagner",
+      "title": "Wolfgang Wagner: Idaea rusticata",
+      "url": "https://www.pyrgus.de/Idaea_rusticata_en.html",
+      "sha256": "0827f5ee3b6d1fcc623bdac78e4d644a05741a63e32bc8df8a033f56473023c6",
+      "checked_at": "2026-12-19",
+      "review_status": "excluded_taxon_mismatch",
+      "reason": "Requested rusticata URL returns a page about Idaea atlantica; not used for rusticata facts."
+    }
+  ]
+}
