@@ -1,0 +1,110 @@
+{
+  "sources": [
+    {
+      "id": "idaea-rusticata-lepi",
+      "title": "Lepiforum: Idaea rusticata",
+      "url": "https://lepiforum.org/wiki/page/Idaea_rusticata",
+      "checked_at": "2026-12-19",
+      "sha256": "d1b6b9af948acda4795d999c3cd524b9d7ce55b4bf9c8326a843bad06f51a13a"
+    },
+    {
+      "id": "simplicia-rectalis-lepi",
+      "title": "Lepiforum: Simplicia rectalis",
+      "url": "https://lepiforum.org/wiki/page/Simplicia_rectalis",
+      "checked_at": "2026-12-19",
+      "sha256": "97f04dc93c6a5eafbc3727e5c4a3328ad0128cd0bf9635d3c7c9d8cdb734c821"
+    },
+    {
+      "id": "aporophyla-australis-wagner",
+      "title": "Wolfgang Wagner: Aporophyla australis",
+      "url": "https://www.pyrgus.de/Aporophyla_australis_en.html",
+      "checked_at": "2026-12-19",
+      "sha256": "2480a90fe8e1b08111d92c4a807debf780dac9544a45f2f98cef01f78c910982"
+    },
+    {
+      "id": "rusticata-expansion2006",
+      "title": "Wirooks & Hirneisen 2006: Zur Arealerweiterung von Idaea rusticata, Melanargia18:209–213",
+      "url": "https://www.ag-rh-w-lepidopterologen.de/_mGala-16_Thea/wp-content/uploads/Melanargia18H4.pdf",
+      "checked_at": "2026-12-19",
+      "sha256": "f7b523364bcf7d24116da8f08af69ed93609ca53ceecd039cc9a809eed2b6623"
+    },
+    {
+      "id": "danish-notes",
+      "title": "Lepidopterologisk Forening: noter til kataloger",
+      "url": "https://lepidoptera.dk/dklist/noter.php",
+      "checked_at": "2026-12-19",
+      "sha256": "ea87e6a940b0610e3d8ea82e6db00ed131aef16bddc6d23e83a24e0a7bc692c6"
+    },
+    {
+      "id": "latvia2022",
+      "title": "LIFE FOR SPECIES / University of Latvia: noteworthy 2022 finds",
+      "url": "https://sarkanagramata.lu.lv/en/news/the-most-interesting-species-finds-in-the-field-work-season-of-2022/",
+      "checked_at": "2026-12-19",
+      "sha256": "8df25893dd035d3b50a546654bd480071963c528523f52bf4f470d1d34872680"
+    },
+    {
+      "id": "uk-australis",
+      "title": "UKmoths: Aporophyla australis",
+      "url": "https://www.ukmoths.org.uk/species/aporophyla-australis/",
+      "checked_at": "2026-12-19",
+      "sha256": "bfa310c9e42127064502ec37269abcca669ef56a86ac60d0e844737fbf49d2aa"
+    },
+    {
+      "id": "australis-monitoring2015",
+      "title": "Baeten et al. 2015: monitoring moths in Grenspark De Zoom–Kalmthoutse Heide",
+      "url": "https://grensparkkalmthoutseheide.com/en/wp-content/uploads/2020/04/2015-monitoring-moths-stijn-baeten-wout-de-rouck-joris-elst-dan-slootmaekers.pdf",
+      "checked_at": "2026-12-19",
+      "sha256": "338be0c3635d4ddcdc9c3daad17840e3c94eb52eb75d776f814c8cfdab5b7205"
+    },
+    {
+      "id": "uk-rusticata",
+      "title": "UKmoths: Idaea rusticata",
+      "url": "https://www.ukmoths.org.uk/species/idaea-rusticata/",
+      "checked_at": "2026-12-19",
+      "sha256": "a3009bd7512cf1f289ec40d137db121d5efb3f5c7960d43d18fc79ff2efe5a74"
+    },
+    {
+      "id": "durham-rusticata",
+      "title": "Durham Moths / VC66: Idaea rusticata",
+      "url": "https://durhammoths.org/taxonomy/geometridae/idaea-rusticata",
+      "checked_at": "2026-12-19",
+      "sha256": "01691951a91bc8e2267cc1ccdb689de5cbbe240c2772ff35652e7a43d5fce358"
+    },
+    {
+      "id": "german-rectalis-redlist",
+      "title": "Rote-Liste-Zentrum: Simplicia rectalis, assessment2011",
+      "url": "https://www.rote-liste-zentrum.de/en/detailseite/?species_uuid=ebec0708-8c04-41c3-ae3c-5dc7716296c9",
+      "checked_at": "2026-12-19",
+      "sha256": "a1cdf625006966baf6bf22cf0c6e523a07dbb9ddec92be078b999640ee451308"
+    },
+    {
+      "id": "sussex-rusticata",
+      "title": "Sussex Moth Group: Idaea rusticata — regional species account",
+      "url": "https://www.sussexmothgroup.org.uk/site/speciesAccount.php?speciesRef=70.0040",
+      "checked_at": "2026-12-19",
+      "sha256": "f9aafdb607fe583b33f1f72bd02358e613c92e48d3aced51dab2415de5db4f6b"
+    },
+    {
+      "id": "check2021",
+      "title": "Aarvik et al. 2021: Additions and corrections to the Nordic-Baltic Checklist",
+      "url": "https://www.entomologiskforening.no/wp-content/uploads/2025/06/Aarvik-et-al-2021.pdf",
+      "sha256": "d46dcc16e68dee7940bed275bbbdc6ce19f582df3360440d0fd9772c94031134",
+      "checked_at": "2026-12-19",
+      "retrieved_at": "2026-12-19T07:26:02.314507+00:00"
+    },
+    {
+      "id": "idaea-rusticata-nrm",
+      "title": "NRM: Idaea rusticata",
+      "url": "http://www3.nrm.se/en/svenska_fjarilar/i/idaea_rusticata.html",
+      "sha256": "6a8832f5f4d10214e3e564ae1c7b4cbcdbe1ba384c0f55a38c3ee22176321019",
+      "checked_at": "2026-12-19"
+    },
+    {
+      "id": "simplicia-rectalis-nrm",
+      "title": "NRM: Simplicia rectalis",
+      "url": "http://www3.nrm.se/en/svenska_fjarilar/s/simplicia_rectalis.html",
+      "sha256": "17bbefb64d6942e8f1b09ea3062d7fbc375f9e25f654052f3211c8a3c463e739",
+      "checked_at": "2026-12-19"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "version": "danish-three-20261219",
+  "checked_at": "2026-12-19",
+  "profiles": [
+    {
+      "scientific_name": "Idaea rusticata",
+      "id": 99,
+      "gbif_key": 5147478,
+      "swedish_name": "brunbandad lövmätare",
+      "family": "Geometridae",
+      "facts": [
+        [
+          "distribution",
+          "Wirooks & Hirneisen (2006) dokumenterar utvidgning norrut längs Rhen och österut från Nederländerna. Dansk katalognot anger förstafynd i Kruså 2010. Durhamdatabasen dokumenterar ett nordligt brittiskt fynd vid Souter Lighthouse 2023 och beskriver expansion i Yorkshire sedan 2006.",
+          [
+            "rusticata-expansion2006",
+            "danish-notes",
+            "durham-rusticata"
+          ]
+        ],
+        [
+          "habitat",
+          "Tyska belägg finns bland annat från stationsmiljö i Hannover. Brittiska lokala fynd beskrivs från trädgårdar, kalkslänter och vegetationsklädda klapperstränder. Vuxenfyndens miljö är inte automatiskt larvens mikromiljö.",
+          [
+            "idaea-rusticata-lepi",
+            "sussex-rusticata"
+          ]
+        ],
+        [
+          "hosts",
+          "Det brittiska underlaget anger murgröna (Hedera) och skogsklematis (Clematis vitalba), men födan är inte lokalt fastställd i Sussex. Undvik att översätta en växtlista till säker svensk föda.",
+          [
+            "uk-rusticata",
+            "sussex-rusticata"
+          ]
+        ],
+        [
+          "search",
+          "Brittisk huvudflygtid juli–augusti; Durham anger slutet av juli–slutet av augusti. Lepiforum har tyska fynd i juni. Detta ger ett försöksfönster juni–augusti i Sverige, inte en verifierad svensk flygkalender.",
+          [
+            "uk-rusticata",
+            "durham-rusticata",
+            "idaea-rusticata-lepi"
+          ]
+        ],
+        [
+          "search",
+          "NRM anger vingbredd 19–21 mm och dansk debut 2010. Dokumentera båda vingparen och storleken; fotografisk likhet räcker inte ensam för ett möjligt svenskt förstafynd.",
+          [
+            "idaea-rusticata-nrm"
+          ]
+        ]
+      ],
+      "status_summary": "Källgranskat bevakningsförslag. Svensk frånvaro är inte bevisad; nationell status och lokal etablering måste bedömas separat.",
+      "limitations": "Svenska sökplatser är hypoteser och inte fyndlokaler. Utländska flygtider och födofynd är regionala underlag, inte säkra svenska kalender- eller värdväxtuppgifter. De licensierade fyndsökningarna gav inga återpublicerbara punkter i vald grannlandsfront; land- och ortsuppgifter visas separat, utan att räknas som observationer.",
+      "rationale": "Wirooks & Hirneisen (2006) dokumenterar utvidgning norrut längs Rhen och österut från Nederländerna. Dansk katalognot anger förstafynd i Kruså 2010. Durhamdatabasen dokumenterar ett nordligt brittiskt fynd vid Souter Lighthouse 2023 och beskriver expansion i Yorkshire sedan 2006.",
+      "gaps": [
+        "Expansionsriktningar är dokumenterade regionalt, inte en sammanhängande spridningsfront ända till Sverige.",
+        "En till synes relevant Wagner-URL visade en annan art, Idaea atlantica, och har uttryckligen uteslutits som faktakälla."
+      ],
+      "hypotheses": [
+        [
+          "Svenskt huvudförslag",
+          "Ljusfångst vid varma trädgårdar, buskiga ruderatmarker och järnvägsnära miljöer i sydvästra Skåne, exempelvis Malmö–Trelleborg och Helsingborgstrakten. Inventera vegetationen på plats; danska förstafyndet nära tyska gränsen ger ingen beräknad svensk ankomsttid."
+        ],
+        [
+          "Tid och metod",
+          "Pröva ljusfångst juni–augusti vid varma trädgårdar och buskiga ruderatmarker i sydvästra Skåne. Notera lokalt mikroklimat och vegetation. Brittisk huvudflygtid är juli–augusti; sena eller tidiga svenska fynd behöver bedömas för sig."
+        ],
+        [
+          "Larvsök kräver försiktighet",
+          "Dokumentera eventuella larver med substrat och uppfödning. Murgröna/klematis i litteraturen är födoexempel, inte ett krav på levande bestånd av just dessa växter på varje sökplats."
+        ]
+      ],
+      "hosts": [
+        [
+          "Hedera",
+          "genus",
+          "uk-rusticata"
+        ],
+        [
+          "Clematis vitalba",
+          "species",
+          "uk-rusticata"
+        ]
+      ],
+      "countries": [
+        [
+          "DE",
+          "Tyskland",
+          "idaea-rusticata-lepi"
+        ],
+        [
+          "DK",
+          "Danmark",
+          "danish-notes"
+        ],
+        [
+          "GB",
+          "Storbritannien",
+          "durham-rusticata"
+        ]
+      ],
+      "localities": [
+        [
+          "DK",
+          "Kruså · danskt förstafynd 2010",
+          [
+            9.4,
+            54.85
+          ],
+          2010,
+          "Dansk katalognot anger Kruså 2010 som förstafynd. Ortsankaret är ungefärligt och är inte fyndkoordinaten.",
+          "danish-notes"
+        ],
+        [
+          "DE",
+          "Hannover–Leinhausen · 2017",
+          [
+            9.69,
+            52.4
+          ],
+          2017,
+          "Vuxna honor insamlades vid stationsbelysning 26/29 juni 2017 enligt Lepiforum. Uppfödningsfoton har inte räknats som nya fältfynd. Ankaret anger stadsdelen ungefärligt.",
+          "idaea-rusticata-lepi"
+        ]
+      ],
+      "expansion": {
+        "scientific_name": "Idaea rusticata",
+        "high_interest": true,
+        "status": "documented_range_expansion",
+        "direction": "Norrut längs Rhen, österut från Nederländerna och norrut i Storbritannien",
+        "period": "Tysk/nederländsk expansionshistorik publicerad 2006; Hannover 2017; nordligt brittiskt fynd 2023",
+        "reason": "Wirooks & Hirneisen dokumenterar en regional arealutvidgning. Senare nordliga fältbelägg finns i Hannover och Durham; dansk förekomst är publicerad från Kruså 2010.",
+        "caveat": "Underlagen visar regionala förändringar och inte en uppmätt sammanhängande front eller säker ankomstprognos för Sverige.",
+        "source_ids": [
+          "rusticata-expansion2006",
+          "idaea-rusticata-lepi",
+          "durham-rusticata",
+          "danish-notes"
+        ],
+        "checked_at": "2026-12-19"
+      },
+      "phenology": {
+        "months": [
+          7,
+          8
+        ],
+        "region": "Great Britain; published main adult flight period, not Sweden",
+        "source_id": "uk-rusticata",
+        "evidence_type": "published regional flight period"
+      },
+      "image": {
+        "scientific_name": "Idaea rusticata",
+        "candidate_id": 99,
+        "filename": "idaea-rusticata.jpg",
+        "local_path": "images/idaea-rusticata.jpg",
+        "sha256": "144bbe8492d1438f7571334ef9f744e1592cbc8c6f8d945b5b8bbd3b964de9ab",
+        "bytes": 29468,
+        "reviewed_at": "2026-12-19",
+        "review_status": "source_identity_license_and_image_visually_reviewed",
+        "modifications": "Originalets JPEG sparad oförändrad; ingen beskärning eller retusch.",
+        "provider": "Naturhistoriska riksmuseet",
+        "title": "NRM: Idaea rusticata",
+        "source_page": "http://www3.nrm.se/en/svenska_fjarilar/i/idaea_rusticata.html",
+        "original_source_url": "http://www3.nrm.se/en/svenska_fjarilar/i/idaea_rusticata.html",
+        "original_source_label": "NRM:s artblad",
+        "original_url": "http://www3.nrm.se/en/svenska_fjarilar/i/images/idaea_rusticata_female.jpg",
+        "download_url": "http://www3.nrm.se/en/svenska_fjarilar/i/images/idaea_rusticata_female.jpg",
+        "author": "Fotograf inte angiven i NRM:s artblad",
+        "license": "NRM-bildlån enligt projektägarens uppgift; inte öppen licens",
+        "license_url": "http://www3.nrm.se/en/svenska_fjarilar/i/idaea_rusticata.html",
+        "credit": "Fotograf inte angiven · NRM",
+        "alt": "Uppspänt exemplar av Idaea rusticata",
+        "selection_note": "NRM:s artbild av hona; originalets bildkoppling och taxonnamn granskade.",
+        "identity_basis": "NRM artblad and visual review; no new genital or DNA identification",
+        "permission": {
+          "note": "Jonas Waldeck har uppgett tidigare bildutbyte och tillstånd att låna NRM-bilder till WCR. Fotograf har inte härletts från HTML-författaren."
+        }
+      }
+    },
+    {
+      "scientific_name": "Aporophyla australis",
+      "id": 100,
+      "gbif_key": 1760857,
+      "swedish_name": "",
+      "family": "Noctuidae",
+      "facts": [
+        [
+          "distribution",
+          "Dansk förekomst finns i Aarvik m.fl. (2021). Grensparks rapport för 2015 beskriver ett fynd i Ruige Heide 2014, innanför tidigare belgiska kustområden, och diskuterar Schelde som möjlig spridningskorridor. Detta är regional spridning, inte ett belägg för en sammanhängande front mot Sverige.",
+          [
+            "check2021",
+            "australis-monitoring2015"
+          ]
+        ],
+        [
+          "habitat",
+          "I norra delen av området är kustmiljöer som sanddyner, klapperstränder och kustbranter viktiga. Wagner redovisar även öppna betesmarker, torra sluttningar och gles skog längre söderut.",
+          [
+            "uk-australis",
+            "aporophyla-australis-wagner"
+          ]
+        ],
+        [
+          "hosts",
+          "Larven är polyfag i örtskiktet. Brittiskt underlag anger gräs och olika örter; en särskild svensk huvudvärdväxt kan inte fastställas.",
+          [
+            "aporophyla-australis-wagner",
+            "uk-australis"
+          ]
+        ],
+        [
+          "search",
+          "En huvudsakligen höstflygande generation. I den nordliga delen ungefär från mitten av september; brittiska uppgifter omfattar sensommar–höst. Larver utvecklas över vinter/vår och puppan har sommarvila enligt Wagner.",
+          [
+            "aporophyla-australis-wagner",
+            "uk-australis"
+          ]
+        ],
+        [
+          "search",
+          "UKmoths anger 36–42 mm och dokumenterar att fjärilen kommer till både ljus och sockerbete. Bestäm mot andra Aporophyla med tydliga bilder av fram- och bakvingar och specialiststöd vid tveksamhet.",
+          [
+            "uk-australis"
+          ]
+        ]
+      ],
+      "status_summary": "Källgranskat bevakningsförslag. Svensk frånvaro är inte bevisad; nationell status och lokal etablering måste bedömas separat.",
+      "limitations": "Svenska sökplatser är hypoteser och inte fyndlokaler. Utländska flygtider och födofynd är regionala underlag, inte säkra svenska kalender- eller värdväxtuppgifter. De licensierade fyndsökningarna gav inga återpublicerbara punkter i vald grannlandsfront; land- och ortsuppgifter visas separat, utan att räknas som observationer.",
+      "rationale": "Dansk förekomst finns i Aarvik m.fl. (2021). Grensparks rapport för 2015 beskriver ett fynd i Ruige Heide 2014, innanför tidigare belgiska kustområden, och diskuterar Schelde som möjlig spridningskorridor. Detta är regional spridning, inte ett belägg för en sammanhängande front mot Sverige.",
+      "gaps": [
+        "Kan förväxlas med andra Aporophyla; robust bestämningsunderlag krävs.",
+        "Ingen högintressantflagga på enbart två råposter i vald grannlandsfront."
+      ],
+      "hypotheses": [
+        [
+          "Svenskt huvudförslag",
+          "Ljus och eventuellt bete vid gräs- och örtrika kustmarker kring Falsterbo–Skanör, Trelleborg och Skånes sydkust i september–oktober. Säkerställ tillträde och lämpligt mikrohabitat på plats."
+        ],
+        [
+          "Höstnätter vid kusten",
+          "Utgå från september–oktober och pröva både ljus och sockerbete vid gräs- och örtrika kustmarker. Skanör–Falsterbo, sydkusten och Kullabygden är geografiska försöksförslag, inte kända svenska förekomster."
+        ],
+        [
+          "Följ upp en möjlig population",
+          "Om återkommande vuxenfynd görs, sök larver i örtskiktet under sen vinter/vår och dokumentera föda. Ett vuxenfynd eller en möjlig införsel är inte i sig belägg för lokal reproduktion."
+        ]
+      ],
+      "hosts": [
+        [
+          "Poaceae",
+          "family",
+          "uk-australis"
+        ],
+        [
+          "Silene maritima",
+          "source-name",
+          "uk-australis"
+        ]
+      ],
+      "countries": [
+        [
+          "DK",
+          "Danmark",
+          "check2021"
+        ],
+        [
+          "BE",
+          "Belgien",
+          "australis-monitoring2015"
+        ],
+        [
+          "GB",
+          "Storbritannien",
+          "uk-australis"
+        ]
+      ],
+      "localities": [
+        [
+          "BE",
+          "Ruige Heide · 2014",
+          [
+            4.36,
+            51.36
+          ],
+          2014,
+          "Grensparks rapport anger ett fynd i Ruige Heide 2014. Referensankaret anger trakten, inte insamlingspunkten; rapportens spridningsresonemang är en regional tolkning.",
+          "australis-monitoring2015"
+        ]
+      ],
+      "phenology": {
+        "months": [
+          8,
+          9,
+          10
+        ],
+        "region": "Great Britain; published adult flight period, not Sweden",
+        "source_id": "uk-australis",
+        "evidence_type": "published regional flight period"
+      },
+      "image": {
+        "scientific_name": "Aporophyla australis",
+        "candidate_id": 100,
+        "filename": "aporophyla-australis.jpg",
+        "local_path": "images/aporophyla-australis.jpg",
+        "sha256": "7777eccb7527f79a31d42ce32e54239e4d92bd6375e35bc484cab775f6d87091",
+        "bytes": 352058,
+        "reviewed_at": "2026-12-19",
+        "review_status": "source_identity_license_and_image_visually_reviewed",
+        "modifications": "Originalets JPEG sparad oförändrad; ingen beskärning eller retusch.",
+        "provider": "Wikimedia Commons / Waarneming.nl",
+        "title": "Aporophyla australis, Lamswaarde 2010-10-05",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Aporophyla_australis.jpg",
+        "original_source_url": "https://waarneming.nl/foto/view/1613962",
+        "original_source_label": "Waarneming.nl image1613962",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Aporophyla_australis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Aporophyla_australis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Joop de Bakker",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0/",
+        "credit": "Joop de Bakker · CC BY 3.0 · Waarneming.nl / Wikimedia Commons",
+        "alt": "Aporophyla australis i vila, fotograferad av Joop de Bakker",
+        "selection_note": "Hel fjäril med tydliga vingteckningar, identifierad av bildkällan.",
+        "identity_basis": "Provider taxon attribution and visual review; no independent genital or DNA identification"
+      }
+    },
+    {
+      "scientific_name": "Simplicia rectalis",
+      "id": 101,
+      "gbif_key": 1778644,
+      "swedish_name": "raklinjesprötfly",
+      "family": "Erebidae",
+      "facts": [
+        [
+          "distribution",
+          "Dansk katalognot anger Vanløse 2011. Lettlands LIFE FOR SPECIES-projekt dokumenterar ett nationellt förstafynd nära Krāslava i början av juli 2022. Samtidigt anger den tyska rödlistans bedömning från 2011 mycket låg förekomst och långsiktig tillbakagång. Nytt landfynd är därför inte liktydigt med generell expansion.",
+          [
+            "danish-notes",
+            "latvia2022",
+            "german-rectalis-redlist"
+          ]
+        ],
+        [
+          "habitat",
+          "Dokumenterade vuxenfynd hos Lepiforum omfattar en nedlagd lertäkt med häckar/ungskog i Österrike och fynd vid bete eller ljus i Brandenburg/Sachsen. Detta fastställer inte larvhabitatet.",
+          [
+            "simplicia-rectalis-lepi"
+          ]
+        ],
+        [
+          "hosts",
+          "NRM:s artblad anger främst torra eklöv som larvföda och förpuppning mellan sammanspunna blad på marken. Detta kompletterar den tidigare kunskapsluckan. Uppgiften är källangiven men kommer från ett äldre artblad (uppdaterat 2015); lokal svensk användning och reproduktion är inte verifierad.",
+          [
+            "simplicia-rectalis-nrm"
+          ]
+        ],
+        [
+          "search",
+          "Granskade fältexempel omfattar juni, juli, augusti och september. Uppfödningsfoton har separerats från fångstdatum; exemplen är inte en fullständig flygkalender.",
+          [
+            "simplicia-rectalis-lepi",
+            "latvia2022"
+          ]
+        ],
+        [
+          "habitat",
+          "Torra eklöv och marknära förpuppning enligt NRM motiverar fokus på lövförna i lämplig brynmiljö. Att larven kan utvecklas i en sådan miljö i Sverige är fortfarande en sökhypotes.",
+          [
+            "simplicia-rectalis-nrm"
+          ]
+        ],
+        [
+          "search",
+          "NRM anger vingbredd 28–34 mm och dansk debut 2011. Förväxlingsrisk och begränsat fyndunderlag motiverar tydliga bilder, uppfödning när det är möjligt och specialistgranskning.",
+          [
+            "simplicia-rectalis-nrm"
+          ]
+        ]
+      ],
+      "status_summary": "Källgranskat bevakningsförslag. Svensk frånvaro är inte bevisad; nationell status och lokal etablering måste bedömas separat.",
+      "limitations": "Svenska sökplatser är hypoteser och inte fyndlokaler. Utländska flygtider och födofynd är regionala underlag, inte säkra svenska kalender- eller värdväxtuppgifter. De licensierade fyndsökningarna gav inga återpublicerbara punkter i vald grannlandsfront; land- och ortsuppgifter visas separat, utan att räknas som observationer.",
+      "rationale": "Dansk katalognot anger Vanløse 2011. Lettlands LIFE FOR SPECIES-projekt dokumenterar ett nationellt förstafynd nära Krāslava i början av juli 2022. Samtidigt anger den tyska rödlistans bedömning från 2011 mycket låg förekomst och långsiktig tillbakagång. Nytt landfynd är därför inte liktydigt med generell expansion.",
+      "gaps": [
+        "NRM:s äldre uppgift om torra eklöv och förpuppning bör kompletteras med modern biologisk dokumentation.",
+        "Det lettiska förstafyndet är ett landfynd, inte ett generellt trendmått.",
+        "Svensk flygtid, föda och etableringsförmåga är inte verifierade."
+      ],
+      "hypotheses": [
+        [
+          "Svenskt huvudförslag",
+          "Pröva ljus och bete vid varma löv- och buskbryn i Blekinge och östra Skåne, gärna intill ek med kvarliggande torr lövförna. Detta bygger på utländska vuxenfynd och NRM:s födouppgift; inga svenska larvbestånd är verifierade."
+        ],
+        [
+          "Larver och marksubstrat",
+          "Om en misstänkt larv hittas bland torra eklöv, dokumentera substrat och försök säkra bestämningen genom uppfödning och expertstöd. Bevara kopplingen mellan larv, kläckt fjäril, plats och datum."
+        ],
+        [
+          "Flygfönster och status",
+          "Utländska fältexempel ligger juni–september. Börja under varma sommarkvällar och följ även sensommar, utan att anta att hela perioden gäller i Sverige. Det lettiska förstafyndet är intressant men bevisar inte generell expansion."
+        ]
+      ],
+      "hosts": [
+        [
+          "Quercus",
+          "genus; dry leaves",
+          "simplicia-rectalis-nrm"
+        ]
+      ],
+      "countries": [
+        [
+          "DE",
+          "Tyskland",
+          "simplicia-rectalis-lepi"
+        ],
+        [
+          "DK",
+          "Danmark",
+          "danish-notes"
+        ],
+        [
+          "LV",
+          "Lettland",
+          "latvia2022"
+        ]
+      ],
+      "localities": [
+        [
+          "DK",
+          "Vanløse · danskt förstafynd 2011",
+          [
+            12.49,
+            55.68
+          ],
+          2011,
+          "Dansk katalognot anger en individ i Vanløse 2011. Markeringen är ett ungefärligt ortsankare och inte exakt fyndplats.",
+          "danish-notes"
+        ],
+        [
+          "LV",
+          "Krāslava · lettiskt förstafynd 2022",
+          [
+            27.17,
+            55.9
+          ],
+          2022,
+          "LIFE FOR SPECIES anger trakten kring Krāslava i början av juli 2022. Markeringen ger en ortsindikation och är inte insamlad koordinat.",
+          "latvia2022"
+        ]
+      ],
+      "phenology": {
+        "months": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "region": "Central Europe/Baltic; dated adult field examples, not a complete flight calendar",
+        "source_id": "simplicia-rectalis-lepi",
+        "evidence_type": "dated field examples, not a complete seasonal distribution"
+      },
+      "image": {
+        "scientific_name": "Simplicia rectalis",
+        "candidate_id": 101,
+        "filename": "simplicia-rectalis.jpg",
+        "local_path": "images/simplicia-rectalis.jpg",
+        "sha256": "e956c2e7c452e1435ca65222baf4b441a47e2e85e3294b9de99c70b539e399c3",
+        "bytes": 37675,
+        "reviewed_at": "2026-12-19",
+        "review_status": "source_identity_license_and_image_visually_reviewed",
+        "modifications": "Originalets JPEG sparad oförändrad; ingen beskärning eller retusch.",
+        "provider": "Naturhistoriska riksmuseet",
+        "title": "NRM: Simplicia rectalis",
+        "source_page": "http://www3.nrm.se/en/svenska_fjarilar/s/simplicia_rectalis.html",
+        "original_source_url": "http://www3.nrm.se/en/svenska_fjarilar/s/simplicia_rectalis.html",
+        "original_source_label": "NRM:s artblad",
+        "original_url": "http://www3.nrm.se/en/svenska_fjarilar/s/images/simplicia_rectalis_female.jpg",
+        "download_url": "http://www3.nrm.se/en/svenska_fjarilar/s/images/simplicia_rectalis_female.jpg",
+        "author": "Fotograf inte angiven i NRM:s artblad",
+        "license": "NRM-bildlån enligt projektägarens uppgift; inte öppen licens",
+        "license_url": "http://www3.nrm.se/en/svenska_fjarilar/s/simplicia_rectalis.html",
+        "credit": "Fotograf inte angiven · NRM",
+        "alt": "Uppspänt exemplar av Simplicia rectalis",
+        "selection_note": "NRM:s artbild av hona; originalets bildkoppling och taxonnamn granskade.",
+        "identity_basis": "NRM artblad and visual review; no new genital or DNA identification",
+        "permission": {
+          "note": "Jonas Waldeck har uppgett tidigare bildutbyte och tillstånd att låna NRM-bilder till WCR. Fotograf har inte härletts från HTML-författaren."
+        }
+      }
+    }
+  ]
+}
